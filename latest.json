@@ -1,13 +1,13 @@
 {
-  "version": "0.3.0-beta.33",
-  "date": "2026-11-07",
-  "title": "Intelitherm ESP S3 PLUS Energy Monitor 0.3.0-beta.33",
-  "notes": "firmware/v0.3.0-beta.33/NOTAS.md",
+  "version": "0.3.0-beta.34",
+  "date": "2026-12-28",
+  "title": "Intelitherm ESP S3 PLUS Energy Monitor 0.3.0-beta.34",
+  "notes": "firmware/v0.3.0-beta.34/NOTAS.md",
   "files": {
     "solar_monitor.ino.bin": {
-      "path": "firmware/v0.3.0-beta.33/solar_monitor.ino.bin",
-      "size": 1960496,
-      "sha256": "36a163a405b27f87f832e51a3da2ad1d4cee735e7f1099937edf531a2a78872a"
+      "path": "firmware/v0.3.0-beta.34/solar_monitor.ino.bin",
+      "size": 1984000,
+      "sha256": "0451fb1f12200f24c8b4dd9a877581fe0e6b278c230cf16e46cb11e0a8b8accf"
     }
   }
 }
